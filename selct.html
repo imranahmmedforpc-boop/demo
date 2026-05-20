@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>select and range tag</title>
+</head>
+<body>
+    <form>
+    choose your profession:
+    <select name="profession"id="profession">
+       <option value="stu">Student</option> 
+       <option value="tea">Teacher</option>
+       
+    </select>
+    <div>
+        choose your profession:
+    <select name="profession"id="profession">
+        <option >Select your opinion</option> 
+       <option value="stu">Student</option> 
+       <option value="tea">Teacher</option>
+       
+    </select>
+    </div>
+     <div>
+        choose your profession:
+    <select name="profession"id="profession">
+        <option >Select your opinion</option> 
+       <option value="stu"selected>Student</option> 
+       <option value="tea">Teacher</option>
+       
+    </select>
+    </div>
+
+    <div>
+        <label for="vol">Volume</label>
+        <input type="range"id="vol"name="volume"min="0"max="100"step="10"value="40">
+    </div>
+    <br>
+    <label="feedback">please enter your feedback</label>
+    <textarea id="feedback"name="Feed"rows="6"cols="80"placeholder="write your feedback"></textarea>
+    <button>submit</button>
+</form>
+</body>
+</html>
